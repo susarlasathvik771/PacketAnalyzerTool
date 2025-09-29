@@ -16,6 +16,7 @@ A lightweight, Python-based packet analyzer for real-time network monitoring, pa
 **Requirements**
 pip install scapy psutil pyqt5 matplotlib
 (Run as Admin to ensure proper packet capture) 
+paste the code in IDE or VSC and run the file
 
 
 **Warning**
